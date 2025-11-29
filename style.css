@@ -1,0 +1,158 @@
+header {
+  display: flex;
+  padding: 0px 30px;
+  gap: 600px;
+  align-items: center;
+  position: fixed;
+  z-index: 999;
+  right: 0;
+  top: 0;
+  background-color: white;
+}
+svg {
+  width: 50px;
+}
+.wix {
+  width: 90px;
+}
+.headertext {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.headerbutton {
+  width: 150px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: black;
+  color: white;
+}
+.secondpartheader {
+  display: flex;
+  gap: 80px;
+}
+a {
+  color: black;
+}
+main {
+  margin-left: -22.5px;
+  margin-top: 92px;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(30, 30, 80);
+}
+.courses {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+h1,
+h3,
+p {
+  color: white;
+}
+.h3section {
+  display: flex;
+  justify-content: center;
+  color: black;
+  font-size: 30px;
+}
+h1 {
+  font-size: 50px;
+}
+img {
+  width: 300px;
+}
+.coursebox-1 {
+  width: 450px;
+  height: 650px;
+  background-image: url("https://static.wixstatic.com/media/fc7570_3d943b929f324e8bb9b4925934bf744f~mv2_d_5760_3840_s_4_2.jpg/v1/fill/w_540,h_835,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fc7570_3d943b929f324e8bb9b4925934bf744f~mv2_d_5760_3840_s_4_2.jpg");
+  position: relative;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.coursebox-2 {
+  width: 450px;
+  background-size: cover;
+  background-image: url("https://static.wixstatic.com/media/fc7570_043acdee000b4850a234eaf94373483a~mv2_d_3920_3346_s_4_2.jpg/v1/fill/w_543,h_835,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fc7570_043acdee000b4850a234eaf94373483a~mv2_d_3920_3346_s_4_2.jpg");
+  position: relative;
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.coursebox-3 {
+  width: 450px;
+  background-size: cover;
+  background-image: url("https://static.wixstatic.com/media/fc7570_45d9b8902e024708b38cba80b28cabab~mv2_d_2848_3769_s_4_2.jpg/v1/fill/w_543,h_835,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fc7570_45d9b8902e024708b38cba80b28cabab~mv2_d_2848_3769_s_4_2.jpg");
+  position: relative;
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.text-1,
+.text-2,
+.text-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 200px;
+  position: absolute;
+  top: 50%;
+  left: 40px;
+}
+button {
+  width: 110px;
+  height: 40px;
+  border-radius: 30px;
+  border: none;
+}
+section {
+  background-color: rgb(255, 208, 0);
+  width: 200px;
+  height: 70px;
+  position: fixed;
+  bottom: 0;
+  right: 20px;
+  z-index: 998;
+}
+.carousel {
+  margin-top: 50px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.carousel-inner {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+@media screen and (max-width: 1440px) {
+    main {
+        width: 1440px;
+    }
+}
+.caruseli {
+    height: 500px;
+    width: auto;
+    background: grey;
+}
